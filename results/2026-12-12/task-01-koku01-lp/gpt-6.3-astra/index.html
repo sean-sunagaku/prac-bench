@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KOKU-01 | SOU DESIGN LAB — 集中タイマー＆環境音ダイヤル</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3v18l15-9z"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m8 3 9 9-9 9"/></symbol>
+</defs></svg>
+<main>
+<section id="top">
+<div class="gallery"><img class="show" src="assets/0.jpg" alt="KOKU-01 アルマイトシルバー" fetchpriority="high"><img src="assets/1.jpg" alt="KOKU-01 マットブラック"><img src="assets/2.jpg" alt="KOKU-01 真鍮リミテッド"></div>
+<header><a class="brand" href="#top"><i></i>SOU DESIGN LAB</a>
+<nav><a href="#about">製品について</a><a href="#demo">体験デモ</a><a href="#spec">仕様</a><a class="pill solid" href="#order">先行予約<svg><use href="#arrow"/></svg></a></nav></header>
+<div class="hero"><h1>KOKU-01</h1><h2>静けさを、ひと回し。</h2><p>無画面の集中タイマー＆環境音ダイヤル</p>
+<div class="actions"><a class="pill solid" href="#order">先行予約する<svg><use href="#arrow"/></svg></a><a class="pill" href="#demo"><svg><use href="#play"/></svg>体験デモ</a></div></div>
+<div class="bottom"><a href="#about"><svg viewBox="0 0 24 24"><path d="M12 2v20m-7-7 7 7 7-7"/></svg>SCROLL</a>
+<div class="controls"><span id="page" aria-live="polite">01</span><b></b>03<button aria-label="前のカラー"><svg style="transform:rotate(180deg)"><use href="#next"/></svg></button><button aria-label="次のカラー"><svg><use href="#next"/></svg></button></div></div>
+</section>
+<section id="about" class="split">
+<div><h2>製品について</h2><h3>回して、押す。</h3>
+<p>ダイヤルを回して時間を決め、天面をひと押し。<br>外周に並ぶ24灯のLEDが、残り時間とともにひとつずつ消えていきます。</p>
+<p>雨音に包まれて本を読む。ホワイトノイズで周囲の話し声をやわらげる。静かに考えたいときは、無音で。</p>
+</div>
+<div id="spec"><h2>仕様</h2><dl>
+<dt>サイズ</dt><dd>直径78 mm × 高さ26 mm</dd>
+<dt>重量</dt><dd>210 g</dd>
+<dt>素材</dt><dd>CNC削り出しアルミニウム筐体</dd>
+<dt>ダイヤル</dt><dd>36ステップ磁気ラチェットクリック機構</dd>
+<dt>電源</dt><dd>USB-C充電（最大30日稼働）</dd>
+<dt>環境音</dt><dd>内蔵スピーカー／無音・雨音・ホワイトノイズ</dd>
+<dt>アプリ連携</dt><dd>スマホアプリ非対応</dd>
+<dt>保証</dt><dd>1年</dd></dl></div>
+</section>
+<section id="demo">
+<div id="dial"><div id="lights"></div><button id="clock" aria-label="天面を押してスタート">25:00</button><div class="adjust"><button aria-label="時間を減らす">−</button><button aria-label="時間を増やす">＋</button></div></div>
+<div class="panel"><h2>体験デモ</h2><h3 id="status" role="status">回して、押して、集中する。</h3>
+<div class="row" id="presets" role="group" aria-label="集中時間"><button>10秒</button><button>5分</button><button>15分</button><button>25分</button><button>50分</button></div>
+<div class="row" id="sound" role="group" aria-label="環境音"><button aria-pressed="true">無音</button><button>雨音</button><button>ホワイトノイズ</button></div>
+<div class="row"><button id="start" class="solid"><svg><use href="#play"/></svg><span>スタート</span></button><button id="reset"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg>リセット</button></div>
+<p>外周をドラッグして時間を設定。天面を押すと始まります。<br>数字はデモ用の表示です。実機では光で残り時間を伝えます。</p></div>
+</section>
+<section id="order" class="split">
+<div class="crop"><img id="preview" src="assets/0.jpg" alt="アルマイトシルバー" loading="lazy"></div>
+<form><h2>先行予約</h2><p>購入シミュレーター　／　2027年3月順次発送</p>
+<fieldset><legend>カラー</legend>
+<label><input type="radio" name="finish" value="0" checked>アルマイトシルバー<i></i></label>
+<label><input type="radio" name="finish" value="1" disabled>マットブラック <small>在庫切れ</small><i></i></label>
+<label><input type="radio" name="finish" value="2">真鍮リミテッド　+¥3,000<i></i></label></fieldset>
+<fieldset><legend>プラン</legend><div class="plans">
+<label><input type="radio" name="plan" value="14800" checked>早割 ¥14,800</label>
+<label><input type="radio" name="plan" value="18500">通常 ¥18,500</label></div>
+<p>先行予約早割は一般予定価格から20%OFF</p></fieldset>
+<label><input type="checkbox" name="mat">専用フェルトデスクマット　+¥2,400</label>
+<div class="total">合計（税込）<output></output></div>
+<button class="solid" id="review">予約内容を確認</button></form>
+</section></main>
+<dialog aria-labelledby="title"><h2 id="title">予約内容を確認</h2><div id="summary"></div><p>2027年3月順次発送</p><p>シミュレーションのため、実際の予約・決済は行われません。</p><div class="row"><button id="back">戻る</button><button class="solid" id="confirm">この内容で予約する</button></div></dialog>
+</body></html>

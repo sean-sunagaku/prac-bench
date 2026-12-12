@@ -1,0 +1,2 @@
+set -eo pipefail
+./film | ffmpeg -hide_banner -loglevel error -stats -y -f rawvideo -pix_fmt rgba -s 1920x1080 -framerate 30 -i - -i GYAKKO.wav -vf 'scale=out_color_matrix=bt709,format=yuv420p' -colorspace bt709 -color_trc bt709 -color_primaries bt709 -c:v libx264 -threads 10 -preset veryfast -crf 20 -af volume=-2dB -c:a aac -b:a 320k -metadata title='逆光 / UMBRA' -movflags +faststart UMBRA-Web.mp4 2>web.log
