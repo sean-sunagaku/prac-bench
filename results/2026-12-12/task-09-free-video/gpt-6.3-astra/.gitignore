@@ -1,0 +1,6 @@
+/.venv/
+/preview/
+/render
+/src/title.raw
+__pycache__/
+.DS_Store
